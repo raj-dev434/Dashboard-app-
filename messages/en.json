@@ -1,0 +1,1384 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "update": "Update",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "skip": "Skip",
+    "continue": "Continue",
+    "close": "Close",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Log out",
+    "login": "Sign in",
+    "signup": "Sign up"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in to WestWP",
+      "description": "Enter your email and password to access your account",
+      "email": "Email",
+      "password": "Password",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up",
+      "signingIn": "Signing in...",
+      "signIn": "Sign in"
+    },
+    "signup": {
+      "title": "Create an account",
+      "description": "Enter your information to get started with WestWP",
+      "name": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "companyName": "Company Name (Optional)",
+      "companyNameHint": "Leave blank to join an existing organization later",
+      "passwordHint": "Must be at least 8 characters with uppercase, lowercase, and number",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "creating": "Creating account...",
+      "createAccount": "Create account"
+    },
+    "resetPassword": {
+      "title": "Reset password",
+      "description": "Enter your email to receive a password reset link",
+      "email": "Email",
+      "sendLink": "Send reset link",
+      "sending": "Sending...",
+      "checkEmail": "Check your email",
+      "emailSent": "We've sent a password reset link to your email address",
+      "setNewPassword": "Set new password",
+      "newPassword": "New Password",
+      "resetting": "Resetting password...",
+      "resetPassword": "Reset password",
+      "success": "Password reset successful",
+      "redirecting": "Redirecting to login page..."
+    },
+    "verifyEmail": {
+      "title": "Verify your email",
+      "description": "Please verify your email address to continue",
+      "verifying": "Verifying...",
+      "verified": "Email verified",
+      "success": "Your email has been verified successfully",
+      "resend": "Resend verification email",
+      "sending": "Sending...",
+      "emailSent": "Verification email sent",
+      "checkInbox": "Check your inbox for the verification link"
+    },
+    "mfa": {
+      "title": "Enable Two-Factor Authentication",
+      "description": "Add an extra layer of security to your account",
+      "enable": "Enable MFA",
+      "settingUp": "Setting up...",
+      "verify": "Verify MFA setup",
+      "description2": "Scan the QR code and enter the code from your authenticator app",
+      "code": "Verification Code",
+      "codeHint": "Enter the 6-digit code from your authenticator app",
+      "verifyAndEnable": "Verify and enable MFA",
+      "verifying": "Verifying...",
+      "enabled": "MFA enabled successfully",
+      "backupCodes": "Backup Codes",
+      "backupCodesHint": "Save these codes in a safe place. You can use them to access your account if you lose your device."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "Welcome to your WestWP dashboard. Manage your sites, content, and insights.",
+    "totalSites": "Total Sites",
+    "activeSites": "Active Sites",
+    "totalPosts": "Total Posts",
+    "pendingInsights": "Pending Insights",
+    "executions": "Executions",
+    "recentActivity": "Recent Activity",
+    "recentActivityDesc": "Your latest actions and updates",
+    "quickActions": "Quick Actions",
+    "quickActionsDesc": "Common tasks and shortcuts",
+    "noActivity": "No recent activity",
+    "connectFirstSite": "Connect your first site to get started",
+    "recentReports": "Recent Reports",
+    "recentReportsDesc": "Your latest generated reports",
+    "noReports": "No reports generated yet",
+    "viewAllReports": "View All Reports",
+    "viewAll": "View All",
+    "status": {
+      "completed": "Completed",
+      "generating": "Generating",
+      "failed": "Failed"
+    },
+    "reportType": {
+      "weekly": "Weekly Report",
+      "monthly": "Monthly Report",
+      "custom": "Custom Report"
+    },
+    "trafficChart": "Traffic Overview",
+    "trafficChartDesc": "Organic traffic trends over time",
+    "traffic": "Traffic",
+    "clicks": "Clicks",
+    "noData": "No data available",
+    "quickActions": {
+      "connectSite": "Connect Site",
+      "connectSiteDesc": "Add a new WordPress site",
+      "createPost": "Create Post",
+      "createPostDesc": "Write a new blog post",
+      "generateAIPost": "Generate AI Post",
+      "generateAIPostDesc": "Create content with AI",
+      "viewInsights": "View Insights",
+      "viewInsightsDesc": "Review AI recommendations",
+      "settings": "Settings",
+      "settingsDesc": "Configure your account"
+    }
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "sites": "Sites",
+    "content": "Content",
+    "insights": "Insights",
+    "reports": "Reports",
+    "settings": "Settings"
+  },
+  "integrations": {
+    "title": "Integrations",
+    "description": "Connect your analytics, SEO, and other tools to get better insights",
+    "all": "All",
+    "connected": "Connected",
+    "available": "Available",
+    "connect": "Connect",
+    "disconnect": "Disconnect",
+    "testConnection": "Test Connection",
+    "connectionSuccessful": "Connection test successful!",
+    "connectionFailed": "Connection test failed",
+    "disconnectConfirm": "Are you sure you want to disconnect this integration?",
+    "loading": "Loading integrations...",
+    "noIntegrations": "No integrations found",
+    "noConnected": "No connected integrations",
+    "noAvailable": "No available integrations",
+    "connectedTo": "Connected to",
+    "lastSynced": "Last synced",
+    "status": {
+      "connected": "Connected",
+      "error": "Error",
+      "disconnected": "Disconnected"
+    }
+  },
+  "onboarding": {
+    "title": "Welcome to WestWP",
+    "description": "Let's get you set up in just a few steps",
+    "welcome": {
+      "title": "Welcome to WestWP!",
+      "description": "Your AI-powered WordPress management platform. Let's get you started.",
+      "aiInsights": "AI-Powered Insights",
+      "aiInsightsDesc": "Get intelligent recommendations for content, SEO, and site optimization powered by AI.",
+      "multiSite": "Multi-Site Management",
+      "multiSiteDesc": "Manage multiple WordPress sites from one dashboard. Connect and monitor all your sites easily.",
+      "automation": "Automated Actions",
+      "automationDesc": "Automate content creation, publishing, and optimization tasks to save time and effort.",
+      "security": "Secure & Reliable",
+      "securityDesc": "Enterprise-grade security with encrypted connections and secure API integrations.",
+      "getStarted": "Get Started"
+    },
+    "siteConnection": {
+      "title": "Connect Your First Site",
+      "description": "Connect your WordPress site to start managing it with WestWP",
+      "siteInfo": "Site Information",
+      "siteInfoDesc": "Enter your WordPress site details",
+      "domain": "Domain",
+      "url": "Site URL",
+      "connectionMethod": "Connection Method",
+      "plugin": "Plugin",
+      "apiKey": "api_key",
+      "oauth": "OAuth",
+      "manual": "Manual",
+      "pluginDesc": "Plugin Connection (Recommended)",
+      "pluginSteps": "Install the WestWP plugin on your WordPress site",
+      "pluginSteps2": "Generate an API key from the plugin settings",
+      "pluginSteps3": "Enter the API key below",
+      "apiKeyPlaceholder": "Enter API key from plugin",
+      "apiSecret": "API Secret (Optional)",
+      "apiSecretPlaceholder": "Enter API secret if required",
+      "restApiDesc": "REST API Connection",
+      "restApiHint": "Use WordPress REST API credentials to connect your site.",
+      "username": "Username",
+      "usernamePlaceholder": "WordPress username",
+      "applicationPassword": "Application Password",
+      "applicationPasswordPlaceholder": "Application password",
+      "applicationPasswordHint": "Create an application password in WordPress user settings",
+      "oauthDesc": "OAuth Connection",
+      "oauthHint": "OAuth connection will be initiated after you click Connect. You'll be redirected to your hosting provider to authorize access.",
+      "manualDesc": "Manual Configuration",
+      "manualHint": "Manual configuration allows you to add site details without automatic connection. You can complete the connection later.",
+      "skip": "Skip for now",
+      "connecting": "Connecting...",
+      "connectSite": "Connect Site"
+    },
+    "integrationSetup": {
+      "title": "Setup Integrations",
+      "description": "Connect your analytics and SEO tools to get better insights",
+      "recommended": "Recommended Integrations",
+      "recommendedDesc": "These integrations will help you get the most out of WestWP",
+      "note": "Note: You can add more integrations later from the Settings page. These recommended integrations will help you get started with better insights and analytics."
+    },
+    "dashboardTour": {
+      "title": "Welcome to Your Dashboard!",
+      "description": "Here's a quick overview of what you can do with WestWP",
+      "dashboardDesc": "Overview of all your sites, content, and insights in one place",
+      "sitesDesc": "Manage all your WordPress sites, monitor health, and track performance",
+      "contentDesc": "Create, manage, and publish content with AI-powered assistance",
+      "insightsDesc": "Get AI-generated recommendations for content and SEO improvements",
+      "reportsDesc": "View detailed analytics and performance reports for your sites",
+      "settingsDesc": "Configure your account, sites, and integration preferences",
+      "quickTips": "Quick Tips",
+      "tip1": "Connect multiple sites to manage them all from one dashboard",
+      "tip2": "Review AI insights regularly to improve your content and SEO",
+      "tip3": "Use the Content section to create and schedule posts",
+      "tip4": "Check Reports for detailed analytics and performance metrics",
+      "goToDashboard": "Go to Dashboard"
+    }
+  },
+  "sites": {
+    "title": "Sites",
+    "description": "Manage your WordPress sites",
+    "addSite": "Add Site",
+    "addFirstSite": "Add Your First Site",
+    "searchPlaceholder": "Search sites...",
+    "filterByStatus": "Filter by status",
+    "project": "Project",
+    "healthScore": "Health Score",
+    "lastSync": "Last sync",
+    "viewDetails": "View Details",
+    "showing": "Showing",
+    "of": "of",
+    "sites": "sites",
+    "previous": "Previous",
+    "next": "Next",
+    "back": "Back",
+    "loading": "Loading site...",
+    "notFound": "Site not found",
+    "testConnection": "Test Connection",
+    "disconnect": "Disconnect",
+    "deleteConfirm": "Are you sure you want to disconnect this site?",
+    "deleteError": "Failed to disconnect site",
+    "status": {
+      "all": "All",
+      "connected": "Connected",
+      "disconnected": "Disconnected",
+      "error": "Error",
+      "pending": "Pending"
+    },
+    "error": {
+      "loading": "Failed to load sites"
+    },
+    "noSites": "No sites found",
+    "noSitesDesc": "Get started by connecting your first WordPress site",
+    "connectionTest": {
+      "success": "Connection test successful!",
+      "failed": "Connection test failed",
+      "error": "Error testing connection"
+    },
+    "details": {
+      "title": "Site Information",
+      "description": "Basic information about this site",
+      "domain": "Domain",
+      "url": "URL",
+      "project": "Project",
+      "connectionMethod": "Connection Method",
+      "createdAt": "Created At",
+      "lastSync": "Last Sync"
+    },
+    "health": {
+      "title": "Site Health",
+      "description": "Current health status and metrics",
+      "score": "Health Score",
+      "wordpressVersion": "WordPress Version",
+      "plugins": "Plugins",
+      "lastCheck": "Last Check",
+      "andMore": "+{count} more",
+      "pluginStatus": {
+        "active": "Active",
+        "inactive": "Inactive",
+        "update_available": "Update Available"
+      }
+    },
+    "settings": {
+      "title": "Site Settings",
+      "description": "Configure site-specific settings",
+      "timezone": "Timezone",
+      "language": "Language",
+      "reportFrequency": "Report Frequency",
+      "save": "Save Settings",
+      "saving": "Saving...",
+      "success": "Settings saved successfully",
+      "error": "Failed to save settings",
+      "frequency": {
+        "daily": "Daily",
+        "weekly": "Weekly",
+        "monthly": "Monthly"
+      }
+    },
+    "connection": {
+      "title": "Connect New Site",
+      "description": "Add a new WordPress site to manage",
+      "method": "Connection Method",
+      "methods": {
+        "plugin": "Plugin",
+        "apiKey": "API Key",
+        "oauth": "OAuth",
+        "manual": "Manual"
+      },
+      "domain": "Domain",
+      "url": "URL",
+      "create": "Create Site",
+      "creating": "Creating...",
+      "connecting": "Connecting...",
+      "cancel": "Cancel",
+      "success": {
+        "title": "Site Created",
+        "description": "Your site has been added successfully",
+        "viewSite": "View Site",
+        "backToList": "Back to List"
+      },
+      "error": {
+        "create": "Failed to create site",
+        "connect": "Failed to connect site"
+      }
+    }
+  },
+  "content": {
+    "title": "Content",
+    "createPost": "Create New Post",
+    "edit": "Edit",
+    "preview": "Preview",
+    "saveDraft": "Save Draft",
+    "publish": "Publish",
+    "saving": "Saving...",
+    "publishing": "Publishing...",
+    "title": "Title",
+    "titlePlaceholder": "Enter post title...",
+    "content": "Content",
+    "contentDescription": "Write your post content using the rich text editor",
+    "excerpt": "Excerpt",
+    "excerptDescription": "A short summary of your post",
+    "excerptPlaceholder": "Enter post excerpt...",
+    "featuredImage": "Featured Image",
+    "error": {
+      "create": "Failed to create post",
+      "update": "Failed to update post"
+    },
+    "seo": {
+      "title": "SEO Settings",
+      "description": "Optimize your post for search engines",
+      "metaTitle": "Meta Title",
+      "metaTitlePlaceholder": "SEO title (recommended: 50-60 characters)",
+      "metaDescription": "Meta Description",
+      "metaDescriptionPlaceholder": "SEO description (recommended: 150-160 characters)",
+      "keywords": "Keywords",
+      "keywordsPlaceholder": "Add keyword",
+      "add": "Add",
+      "characters": "characters"
+    },
+    "preview": {
+      "title": "Content Preview",
+      "description": "Preview how your post will appear",
+      "preview": "Preview",
+      "seoPreview": "SEO Preview",
+      "postPreview": "Post Preview",
+      "noDescription": "No description provided",
+      "noContent": "No content yet",
+      "untitled": "Untitled Post"
+    },
+    "scheduling": {
+      "schedule": "Schedule Post",
+      "description": "Schedule this post to be published at a specific date and time",
+      "dateTime": "Date & Time",
+      "willPublish": "Will publish on"
+    },
+    "publish": {
+      "title": "Publish Settings",
+      "description": "Configure when and how to publish this post"
+    },
+    "ai": {
+      "title": "Generate AI Post",
+      "description": "Create high-quality content using AI",
+      "generate": "Generate Post",
+      "generating": "Generating...",
+      "cancel": "Cancel",
+      "creditsUsed": "{count} credit used",
+      "error": {
+        "generate": "Failed to generate post"
+      },
+      "topic": {
+        "title": "Topic",
+        "description": "What should the post be about?",
+        "placeholder": "Enter the topic or subject for your post..."
+      },
+      "goal": {
+        "title": "Content Goal",
+        "description": "What is the primary goal of this content?",
+        "topicalAuthority": "Topical Authority",
+        "seoOptimization": "SEO Optimization",
+        "engagement": "Engagement"
+      },
+      "tone": {
+        "title": "Writing Tone",
+        "description": "What tone should the content have?",
+        "professional": "Professional",
+        "casual": "Casual",
+        "technical": "Technical"
+      },
+      "keywords": {
+        "title": "Target Keywords",
+        "description": "Optional: Add keywords to optimize for",
+        "placeholder": "Enter keyword",
+        "add": "Add"
+      },
+      "language": {
+        "title": "Language"
+      },
+      "advanced": {
+        "title": "Advanced Options",
+        "description": "Customize the generated content",
+        "includeHeadings": "Include Headings",
+        "includeFaqs": "Include FAQs",
+        "includeCitations": "Include Citations",
+        "wordCount": "Word Count",
+        "wordCountHint": "Recommended: 1000-2000 words"
+      },
+      "credits": {
+        "title": "Credits",
+        "description": "Estimated credits required",
+        "estimated": "{count} credit"
+      },
+      "generationStatus": {
+        "title": "Generation Status",
+        "generating": "Generating your post...",
+        "completed": "Generation completed!",
+        "failed": "Generation failed",
+        "complete": "complete",
+        "estimatedCompletion": "Estimated completion"
+      }
+    }
+  },
+  "insights": {
+    "title": "Insights",
+    "description": "AI-generated recommendations for your content and SEO",
+    "searchPlaceholder": "Search insights...",
+    "filterByStatus": "Filter by status",
+    "filterByPriority": "Filter by priority",
+    "site": "Site",
+    "category": "Category",
+    "suggestedActions": "Suggested Actions",
+    "viewDetails": "View Details",
+    "showing": "Showing",
+    "of": "of",
+    "insights": "insights",
+    "previous": "Previous",
+    "next": "Next",
+    "back": "Back",
+    "loading": "Loading insight...",
+    "notFound": "Insight not found",
+    "approve": "Approve",
+    "reject": "Reject",
+    "approving": "Approving...",
+    "rejecting": "Rejecting...",
+    "cancel": "Cancel",
+    "status": {
+      "all": "All",
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "executed": "Executed"
+    },
+    "priority": {
+      "all": "All",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "error": {
+      "loading": "Failed to load insights",
+      "approve": "Failed to approve insight",
+      "reject": "Failed to reject insight",
+      "saveNotes": "Failed to save notes"
+    },
+    "noInsights": "No insights found",
+    "noInsightsDesc": "AI insights will appear here as they are generated",
+    "details": {
+      "title": "Insight Information",
+      "description": "Details about this insight",
+      "category": "Category",
+      "site": "Site",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At"
+    },
+    "evidence": {
+      "title": "Evidence",
+      "description": "Supporting data for this insight",
+      "keywords": "Keywords",
+      "searchVolume": "Search Volume",
+      "competition": "Competition",
+      "currentRanking": "Current Ranking",
+      "relatedContent": "Related Content"
+    },
+    "actions": {
+      "title": "Suggested Actions",
+      "description": "Actions recommended based on this insight"
+    },
+    "notes": {
+      "title": "Notes",
+      "description": "Add your own notes about this insight",
+      "placeholder": "Enter your notes...",
+      "save": "Save Notes",
+      "saving": "Saving...",
+      "saved": "Notes saved successfully"
+    },
+    "approveDialog": {
+      "title": "Approve Insight",
+      "description": "Approve this insight for execution",
+      "notesPlaceholder": "Optional notes about approval..."
+    },
+    "rejectDialog": {
+      "title": "Reject Insight",
+      "description": "Reject this insight",
+      "reasonPlaceholder": "Optional reason for rejection..."
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "languageFilter": {
+      "label": "Language",
+      "placeholder": "Select language",
+      "all": "All Languages"
+    },
+    "regionSelector": {
+      "label": "Region",
+      "placeholder": "Select region"
+    },
+    "segmented": {
+      "title": "Multilingual Reports",
+      "description": "View reports segmented by language and region",
+      "back": "Back to Reports",
+      "noReports": "No reports found",
+      "reportTitle": "{type} Report",
+      "tabs": {
+        "all": "All"
+      }
+    },
+    "report": "Report",
+    "loading": "Loading report...",
+    "back": "Back",
+    "export": "Export",
+    "exporting": "Exporting...",
+    "notFound": "Report not found",
+    "type": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "custom": "Custom"
+    },
+    "status": {
+      "completed": "Completed",
+      "generating": "Generating",
+      "failed": "Failed"
+    },
+    "error": {
+      "loading": "Failed to load report",
+      "export": "Failed to export report"
+    },
+    "summary": {
+      "title": "Summary",
+      "traffic": "Traffic",
+      "trafficChange": "Change from previous period",
+      "rankings": "Rankings",
+      "rankingsChange": "Change from previous period",
+      "insights": "Insights",
+      "newInsights": "New insights generated"
+    },
+    "trends": {
+      "title": "Trends",
+      "description": "Performance trends over the reporting period"
+    },
+    "insights": {
+      "title": "AI Insights",
+      "description": "Key insights and recommendations from this report",
+      "viewInsight": "View Insight"
+    },
+    "metadata": {
+      "title": "Report Metadata",
+      "type": "Type",
+      "site": "Site",
+      "dateRange": "Date Range",
+      "generatedAt": "Generated At"
+    }
+  },
+  "campaigns": {
+    "title": "Campaigns",
+    "description": "Manage your bulk content campaigns",
+    "create": "Create Campaign",
+    "createFirst": "Create Your First Campaign",
+    "noCampaigns": "No campaigns found. Create your first campaign to get started.",
+    "progress": "Progress",
+    "published": "{count} published",
+    "keywordsCount": "{count} keywords",
+    "back": "Back",
+    "notFound": "Campaign not found",
+    "createdAt": "Created",
+    "status": {
+      "active": "Active",
+      "completed": "Completed",
+      "paused": "Paused"
+    },
+    "create": {
+      "title": "Create New Campaign",
+      "description": "Create a bulk content campaign with multiple keywords",
+      "formTitle": "Campaign Details",
+      "formDescription": "Fill in the details for your new campaign",
+      "name": "Campaign Name",
+      "namePlaceholder": "Enter campaign name",
+      "site": "Site",
+      "sitePlaceholder": "Select a site",
+      "keywords": "Keywords",
+      "goal": "Content Goal",
+      "tone": "Writing Tone",
+      "language": "Language",
+      "batchSize": "Batch Size",
+      "batchSizeHint": "Number of posts to generate per batch (1-50)",
+      "autoPublish": "Auto Publish",
+      "autoPublishDesc": "Automatically publish generated posts",
+      "create": "Create Campaign",
+      "creating": "Creating...",
+      "error": {
+        "create": "Failed to create campaign"
+      },
+      "goals": {
+        "topicalAuthority": "Topical Authority",
+        "seoOptimization": "SEO Optimization",
+        "engagement": "Engagement"
+      },
+      "tones": {
+        "professional": "Professional",
+        "casual": "Casual",
+        "technical": "Technical"
+      }
+    },
+    "keywords": {
+      "placeholder": "Enter keyword",
+      "add": "Add",
+      "hint": "Press Enter or click Add to add keywords"
+    },
+    "progress": {
+      "title": "Campaign Progress",
+      "description": "Track the progress of your campaign",
+      "generated": "Generated",
+      "published": "Published",
+      "total": "Total",
+      "pending": "Pending"
+    },
+    "approval": {
+      "title": "Batch Approval",
+      "description": "Select and approve multiple posts at once",
+      "selectAll": "Select All",
+      "deselectAll": "Deselect All",
+      "selected": "{count} selected",
+      "approveSelected": "Approve Selected",
+      "approving": "Approving...",
+      "noPosts": "No posts available for approval",
+      "generatedAt": "Generated at",
+      "success": "Posts approved successfully",
+      "error": "Failed to approve posts"
+    },
+    "keywords": {
+      "title": "Keywords",
+      "description": "Keywords in this campaign",
+      "status": {
+        "pending": "Pending",
+        "generating": "Generating",
+        "completed": "Completed",
+        "failed": "Failed"
+      }
+    },
+    "settings": {
+      "title": "Campaign Settings",
+      "description": "Settings for this campaign",
+      "goal": "Goal",
+      "tone": "Tone",
+      "language": "Language",
+      "autoPublish": "Auto Publish",
+      "batchSize": "Batch Size",
+      "goals": {
+        "topicalAuthority": "Topical Authority",
+        "seoOptimization": "SEO Optimization",
+        "engagement": "Engagement"
+      },
+      "tones": {
+        "professional": "Professional",
+        "casual": "Casual",
+        "technical": "Technical"
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Manage your account and organization settings",
+    "tabs": {
+      "domain": "Domain",
+      "schedule": "Schedule",
+      "email": "Email",
+      "language": "Language",
+      "theme": "Theme"
+    },
+    "domain": {
+      "title": "Domain & Organization",
+      "description": "Configure your organization name and domain settings",
+      "companyName": "Company Name",
+      "companyNamePlaceholder": "Enter your company name",
+      "companyNameHint": "This name will be used in reports and communications",
+      "save": "Save Changes",
+      "saving": "Saving...",
+      "success": "Settings saved successfully",
+      "error": "Failed to save settings"
+    },
+    "schedule": {
+      "title": "Schedule Settings",
+      "description": "Configure report generation and timezone settings",
+      "reportFrequency": "Report Frequency",
+      "reportFrequencyHint": "How often should reports be generated?",
+      "timezone": "Timezone",
+      "timezoneHint": "Select your timezone for accurate scheduling",
+      "save": "Save Changes",
+      "saving": "Saving...",
+      "success": "Schedule settings saved successfully",
+      "error": "Failed to save schedule settings",
+      "frequency": {
+        "daily": "Daily",
+        "weekly": "Weekly",
+        "monthly": "Monthly"
+      }
+    },
+    "email": {
+      "title": "Email Preferences",
+      "description": "Manage your email notification preferences",
+      "emailNotifications": "Email Notifications",
+      "emailNotificationsDesc": "Receive email notifications for reports and important updates",
+      "save": "Save Changes",
+      "saving": "Saving...",
+      "success": "Email preferences saved successfully",
+      "error": "Failed to save email preferences"
+    },
+    "language": {
+      "title": "Language Preferences",
+      "description": "Set your preferred language for the interface",
+      "language": "Language",
+      "languageHint": "Changing language will reload the page",
+      "save": "Save Changes",
+      "saving": "Saving...",
+      "success": "Language preference saved successfully",
+      "error": "Failed to save language preference"
+    },
+    "theme": {
+      "title": "Theme Preferences",
+      "description": "Customize the appearance of the interface",
+      "theme": "Theme",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System",
+      "currentTheme": "Current Theme",
+      "description": "Choose your preferred theme. System will match your device settings."
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "description": "Manage your account information, security settings, and preferences",
+    "tabs": {
+      "information": "Information",
+      "security": "Security",
+      "password": "Password"
+    },
+    "information": {
+      "title": "Profile Information",
+      "description": "Update your personal information",
+      "name": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "nameHint": "This name will be displayed in the application",
+      "email": "Email Address",
+      "emailHint": "Email address cannot be changed. Contact support if you need to change it.",
+      "save": "Save Changes",
+      "saving": "Saving...",
+      "success": "Profile updated successfully",
+      "successDescription": "Your profile information has been updated",
+      "error": "Failed to update profile",
+      "errorDescription": "Please try again"
+    },
+    "security": {
+      "title": "Security Settings",
+      "description": "Manage your account security",
+      "mfa": {
+        "title": "Multi-Factor Authentication",
+        "description": "Add an extra layer of security to your account",
+        "status": "MFA Status",
+        "enabled": "Enabled",
+        "disabled": "Disabled",
+        "setup": "Setup MFA",
+        "manage": "Manage MFA"
+      },
+      "sessions": {
+        "title": "Active Sessions",
+        "description": "Manage your active login sessions",
+        "noSessions": "No active sessions",
+        "lastActivity": "Last activity",
+        "revoke": "Revoke",
+        "revokeAll": "Revoke All Sessions",
+        "revokeAllConfirm": "Are you sure you want to revoke all sessions? You will be logged out."
+      },
+      "password": {
+        "title": "Change Password",
+        "description": "Update your account password",
+        "currentPassword": "Current Password",
+        "currentPasswordPlaceholder": "Enter your current password",
+        "newPassword": "New Password",
+        "newPasswordPlaceholder": "Enter your new password",
+        "confirmPassword": "Confirm New Password",
+        "confirmPasswordPlaceholder": "Confirm your new password",
+        "passwordHint": "Password must be at least 8 characters with uppercase, lowercase, and number",
+        "changePassword": "Change Password",
+        "changing": "Changing...",
+        "success": "Password changed successfully",
+        "successDescription": "Your password has been updated",
+        "error": "Failed to change password",
+        "errorDescription": "Please check your current password and try again",
+        "passwordsDoNotMatch": "New passwords do not match",
+        "validation": {
+          "minLength": "Password must be at least 8 characters",
+          "uppercase": "Password must contain at least one uppercase letter",
+          "lowercase": "Password must contain at least one lowercase letter",
+          "number": "Password must contain at least one number"
+        }
+      }
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "openNotifications": "Open notifications",
+    "loading": "Loading notifications...",
+    "noNotifications": "No notifications",
+    "unread": "unread",
+    "markAllRead": "Mark all as read",
+    "markAsRead": "Mark as read",
+    "delete": "Delete",
+    "viewAll": "View all notifications",
+    "types": {
+      "info": "Information",
+      "success": "Success",
+      "warning": "Warning",
+      "error": "Error",
+      "system": "System"
+    }
+  },
+  "alerts": {
+    "title": "Alerts",
+    "description": "Configure and manage alerts for site health, performance, and security",
+    "createAlert": "Create Alert",
+    "createFirstAlert": "Create Your First Alert",
+    "searchPlaceholder": "Search alerts...",
+    "filterType": "Filter by type",
+    "filterSeverity": "Filter by severity",
+    "filterStatus": "Filter by status",
+    "allTypes": "All Types",
+    "allSeverities": "All Severities",
+    "allStatuses": "All Statuses",
+    "name": "Name",
+    "type": "Type",
+    "severity": "Severity",
+    "site": "Site",
+    "triggerCount": "Triggered",
+    "lastTriggered": "Last Triggered",
+    "status": "Status",
+    "actions": "Actions",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "never": "Never",
+    "view": "View",
+    "noAlerts": "No alerts found",
+    "toggleError": "Failed to toggle alert",
+    "types": {
+      "siteHealth": "Site Health",
+      "performance": "Performance",
+      "seo": "SEO",
+      "security": "Security"
+    },
+    "severity": {
+      "info": "Info",
+      "warning": "Warning",
+      "critical": "Critical"
+    },
+    "allSites": "All Sites"
+  },
+  "xapplets": {
+    "title": "Xapplets",
+    "description": "Connect and manage Xapplets (n8n) workflows for automation",
+    "tabs": {
+      "status": "Connection",
+      "workflows": "Workflows"
+    },
+    "connection": {
+      "title": "Connect Xapplets",
+      "description": "Connect your Xapplets (n8n) instance to enable workflow automation",
+      "name": "Connection Name",
+      "namePlaceholder": "Enter connection name",
+      "url": "Xapplets URL",
+      "urlPlaceholder": "https://your-xapplets-instance.com",
+      "urlHint": "Enter the URL of your Xapplets (n8n) instance",
+      "apiKey": "API Key (Optional)",
+      "apiKeyPlaceholder": "Enter API key if required",
+      "apiKeyHint": "Some Xapplets instances require an API key for authentication",
+      "testConnection": "Test Connection",
+      "testing": "Testing...",
+      "testSuccess": "Connection successful",
+      "testError": "Connection failed",
+      "connect": "Connect",
+      "connecting": "Connecting...",
+      "connectError": "Failed to connect to Xapplets"
+    },
+    "status": {
+      "title": "Xapplets Connection",
+      "notConnected": "Xapplets is not connected",
+      "connectNow": "Connect Xapplets",
+      "lastSync": "Last Sync",
+      "never": "Never",
+      "refresh": "Refresh",
+      "openXapplets": "Open Xapplets",
+      "status": {
+        "connected": "Connected",
+        "disconnected": "Disconnected",
+        "error": "Error"
+      }
+    },
+    "workflows": {
+      "title": "Workflows",
+      "description": "Manage and monitor Xapplets workflows",
+      "noWorkflows": "No workflows found",
+      "type": "Type",
+      "status": "Status",
+      "executions": "Executions",
+      "lastExecuted": "Last Executed",
+      "execute": "Execute",
+      "executing": "Executing...",
+      "executeSuccess": "Workflow executed successfully",
+      "executeError": "Failed to execute workflow",
+      "toggleError": "Failed to toggle workflow",
+      "types": {
+        "data_collection": "Data Collection",
+        "alert": "Alert",
+        "report_generation": "Report Generation",
+        "event_driven": "Event Driven",
+        "custom": "Custom"
+      },
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive",
+        "error": "Error"
+      }
+    }
+  },
+  "analytics": {
+    "title": "Analytics",
+    "description": "Advanced analytics and performance monitoring",
+    "selectSite": "Select Site",
+    "allSites": "All Sites",
+    "tabs": {
+      "overview": "Overview",
+      "performance": "Performance",
+      "traffic": "Traffic"
+    },
+    "coreWebVitals": {
+      "title": "Core Web Vitals",
+      "description": "Measurements of user experience on your site",
+      "noData": "No Core Web Vitals data available",
+      "lcp": "LCP",
+      "lcpDescription": "Largest Contentful Paint - loading performance",
+      "fid": "FID",
+      "fidDescription": "First Input Delay - interactivity",
+      "cls": "CLS",
+      "clsDescription": "Cumulative Layout Shift - visual stability",
+      "inp": "INP",
+      "inpDescription": "Interaction to Next Paint - responsiveness",
+      "deviceType": "Device Type",
+      "device": {
+        "mobile": "Mobile",
+        "desktop": "Desktop"
+      },
+      "status": {
+        "good": "Good",
+        "needs-improvement": "Needs Improvement",
+        "poor": "Poor"
+      }
+    },
+    "performance": {
+      "chartTitle": "Performance Metrics",
+      "chartDescription": "Track performance metrics over time",
+      "noData": "No performance data available",
+      "allDevices": "All Devices",
+      "mobile": "Mobile",
+      "desktop": "Desktop",
+      "metrics": {
+        "pageLoadTime": "Page Load Time",
+        "ttfb": "Time to First Byte",
+        "domContentLoaded": "DOM Content Loaded",
+        "fullyLoaded": "Fully Loaded"
+      }
+    },
+    "traffic": {
+      "chartTitle": "Traffic Analysis",
+      "chartDescription": "Analyze traffic patterns and trends",
+      "noData": "No traffic data available",
+      "metrics": {
+        "sessions": "Sessions",
+        "pageviews": "Pageviews",
+        "uniqueVisitors": "Unique Visitors"
+      }
+    }
+  },
+  "seo": {
+    "title": "SEO Performance",
+    "description": "Track SEO performance, keywords, and search visibility",
+    "selectSite": "Select Site",
+    "allSites": "All Sites",
+    "tabs": {
+      "overview": "Overview",
+      "keywords": "Keywords",
+      "visibility": "Visibility",
+      "technical": "Technical"
+    },
+    "score": {
+      "title": "SEO Score",
+      "description": "Overall SEO health score and breakdown",
+      "noData": "No SEO score data available",
+      "overall": "Overall",
+      "overallDescription": "Combined SEO score",
+      "technical": "Technical",
+      "technicalDescription": "Technical SEO health",
+      "content": "Content",
+      "contentDescription": "Content quality and optimization",
+      "authority": "Authority",
+      "authorityDescription": "Domain and page authority",
+      "lastMeasured": "Last Measured"
+    },
+    "keywords": {
+      "title": "Keyword Tracking",
+      "description": "Track keyword rankings and performance",
+      "searchPlaceholder": "Search keywords...",
+      "noKeywords": "No keywords tracked",
+      "keyword": "Keyword",
+      "currentRanking": "Current",
+      "previousRanking": "Previous",
+      "change": "Change",
+      "searchVolume": "Search Volume",
+      "competition": "Competition",
+      "notRanked": "Not Ranked"
+    },
+    "visibility": {
+      "chartTitle": "Search Visibility",
+      "chartDescription": "Track search visibility trends over time",
+      "noData": "No visibility data available",
+      "visibilityScore": "Visibility Score",
+      "rankingKeywords": "Ranking Keywords"
+    },
+    "technical": {
+      "title": "Technical SEO Issues",
+      "description": "Monitor technical SEO health and issues",
+      "noIssues": "No technical SEO issues found",
+      "affectedUrls": "affected URLs",
+      "severity": {
+        "critical": "Critical",
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low"
+      },
+      "category": {
+        "crawlability": "Crawlability",
+        "indexability": "Indexability",
+        "mobile": "Mobile",
+        "speed": "Speed",
+        "security": "Security"
+      }
+    }
+  },
+  "webhooks": {
+    "title": "Webhooks",
+    "description": "Configure and manage webhook endpoints for external integrations",
+    "createWebhook": "Create Webhook",
+    "createFirstWebhook": "Create Your First Webhook",
+    "noWebhooks": "No webhooks configured",
+    "name": "Name",
+    "url": "URL",
+    "events": "Events",
+    "status": "Status",
+    "lastTriggered": "Last Triggered",
+    "actions": "Actions",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "never": "Never",
+    "view": "View",
+    "logs": "Logs",
+    "test": "Test",
+    "testing": "Testing...",
+    "testResult": "Test Result",
+    "success": "Success",
+    "failed": "Failed",
+    "editWebhook": "Edit Webhook",
+    "editDescription": "Update webhook configuration",
+    "back": "Back",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "deleteConfirmTitle": "Delete Webhook?",
+    "deleteConfirmDescription": "Are you sure you want to delete this webhook? This action cannot be undone.",
+    "toggleError": "Failed to toggle webhook",
+    "deleteError": "Failed to delete webhook",
+    "loadError": "Failed to load webhook",
+    "notFound": "Webhook not found",
+    "createDescription": "Create a new webhook endpoint",
+    "form": {
+      "title": "Webhook Configuration",
+      "description": "Configure your webhook endpoint",
+      "name": "Name",
+      "namePlaceholder": "Enter webhook name",
+      "url": "Webhook URL",
+      "urlPlaceholder": "https://your-endpoint.com/webhook",
+      "urlHint": "Enter the URL where webhook events will be sent",
+      "method": "HTTP Method",
+      "payloadFormat": "Payload Format",
+      "events": "Events",
+      "eventsHint": "Select the events that will trigger this webhook",
+      "site": "Site",
+      "allSites": "All Sites",
+      "secret": "Secret Key",
+      "secretPlaceholder": "Enter secret key for signature verification",
+      "secretHint": "Optional: Secret key for webhook signature verification",
+      "save": "Save",
+      "saving": "Saving...",
+      "saveError": "Failed to save webhook",
+      "loadError": "Failed to load webhook"
+    }
+  },
+  "billing": {
+    "title": "Billing & Plans",
+    "description": "Manage your subscription, billing, and usage",
+    "currentPlan": "Current Plan",
+    "nextBilling": "Next Billing",
+    "periodEnd": "Period End",
+    "renewsOn": "Renews on",
+    "dueOn": "Due on",
+    "noUpcomingInvoice": "No upcoming invoice",
+    "cancelsAtPeriodEnd": "Cancels at period end",
+    "tabs": {
+      "overview": "Overview",
+      "plans": "Plans",
+      "usage": "Usage",
+      "invoices": "Invoices",
+      "payment": "Payment Methods"
+    },
+    "status": {
+      "active": "Active",
+      "past_due": "Past Due",
+      "canceled": "Canceled",
+      "trialing": "Trialing",
+      "incomplete": "Incomplete"
+    },
+    "plans": {
+      "popular": "Popular",
+      "month": "mo",
+      "year": "yr",
+      "sites": "Sites",
+      "aiCredits": "AI Credits",
+      "integrations": "Integrations",
+      "unlimited": "Unlimited",
+      "currentPlan": "Current Plan",
+      "upgrade": "Upgrade",
+      "upgrading": "Upgrading...",
+      "upgradeSuccess": "Plan upgraded successfully",
+      "upgradeError": "Failed to upgrade plan"
+    },
+    "usage": {
+      "title": "Usage Tracking",
+      "description": "Track your usage across all features",
+      "noData": "No usage data available",
+      "sites": "Sites",
+      "aiCredits": "AI Credits",
+      "integrations": "Integrations",
+      "storage": "Storage",
+      "apiCalls": "API Calls",
+      "unlimited": "Unlimited",
+      "resetsOn": "Resets on"
+    },
+    "invoices": {
+      "title": "Billing History",
+      "description": "View and download your invoices",
+      "noInvoices": "No invoices found",
+      "number": "Invoice #",
+      "date": "Date",
+      "amount": "Amount",
+      "status": "Status",
+      "period": "Period",
+      "actions": "Actions",
+      "download": "Download",
+      "downloadError": "Failed to download invoice",
+      "status": {
+        "paid": "Paid",
+        "pending": "Pending",
+        "failed": "Failed",
+        "void": "Void"
+      }
+    },
+    "paymentMethods": {
+      "title": "Payment Methods",
+      "description": "Manage your payment methods",
+      "noPaymentMethods": "No payment methods added",
+      "addPaymentMethod": "Add Payment Method",
+      "addPaymentMethodHint": "Payment method management will be handled by Stripe checkout",
+      "default": "Default",
+      "expires": "Expires",
+      "setDefault": "Set as Default",
+      "setDefaultError": "Failed to set default payment method",
+      "deleteConfirmTitle": "Delete Payment Method?",
+      "deleteConfirmDescription": "Are you sure you want to delete this payment method?",
+      "deleteError": "Failed to delete payment method",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    }
+  },
+  "errors": {
+    "networkError": "Network error - please check your connection",
+    "unauthorized": "Unauthorized access",
+    "notFound": "Resource not found",
+    "serverError": "Server error - please try again later",
+    "validationError": "Validation error",
+    "unknownError": "An unknown error occurred"
+  },
+  "executions": {
+    "title": "Executions",
+    "description": "Track execution of insights and actions",
+    "noExecutions": "No executions found",
+    "notFound": "Execution not found",
+    "back": "Back",
+    "retry": "Retry Execution",
+    "createdAt": "Created",
+    "completedAt": "Completed",
+    "types": {
+      "create_post": "Create Post",
+      "update_post": "Update Post",
+      "publish_post": "Publish Post"
+    },
+    "details": {
+      "title": "Execution Details",
+      "description": "Information about this execution",
+      "type": "Type",
+      "status": "Status",
+      "createdAt": "Created At",
+      "completedAt": "Completed At",
+      "error": "Error"
+    },
+    "outcome": {
+      "title": "Execution Outcome",
+      "description": "Result of the execution",
+      "success": "Success",
+      "failed": "Failed",
+      "postId": "WordPress Post ID",
+      "viewPost": "View Post"
+    },
+    "logs": {
+      "title": "Execution Logs",
+      "description": "Detailed logs for this execution",
+      "noLogs": "No logs available",
+      "viewMetadata": "View Metadata"
+    }
+  },
+  "tasks": {
+    "title": "Tasks",
+    "priority": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "status": {
+      "todo": "To Do",
+      "inProgress": "In Progress",
+      "done": "Done"
+    },
+    "hasNotes": "Has notes",
+    "actions": {
+      "moveToInProgress": "Move to In Progress",
+      "editNotes": "Edit Notes",
+      "viewInsight": "View Insight"
+    },
+    "board": {
+      "title": "Task Board",
+      "description": "Manage your tasks in a Kanban-style board",
+      "columns": {
+        "todo": "To Do",
+        "inProgress": "In Progress",
+        "done": "Done"
+      },
+      "noTasks": "No tasks in this column"
+    },
+    "checklist": {
+      "title": "Task Checklist",
+      "description": "Track tasks related to this insight",
+      "completed": "completed",
+      "progress": "Progress",
+      "noTasks": "No tasks available"
+    },
+    "notes": {
+      "title": "Task Notes",
+      "description": "Add notes for: {title}",
+      "label": "Notes",
+      "placeholder": "Enter your notes...",
+      "save": "Save Notes",
+      "saving": "Saving...",
+      "cancel": "Cancel"
+    }
+  },
+  "emails": {
+    "preview": {
+      "title": "Email Preview",
+      "description": "Preview and test email templates",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter email address",
+      "preview": "Preview",
+      "testSend": "Send Test",
+      "subject": "Subject",
+      "content": "Content",
+      "tabs": {
+        "html": "HTML",
+        "text": "Plain Text"
+      },
+      "previewError": "Failed to preview email",
+      "testSendSuccess": "Test email sent successfully",
+      "testSendError": "Failed to send test email"
+    },
+    "templates": {
+      "title": "Email Templates",
+      "description": "Available email templates",
+      "selectTemplate": "Select Template",
+      "subject": "Subject",
+      "preview": "Preview",
+      "types": {
+        "weekly": "Weekly",
+        "monthly": "Monthly",
+        "custom": "Custom"
+      }
+    }
+  },
+  "common": {
+    "yes": "Yes",
+    "no": "No"
+  }
+}

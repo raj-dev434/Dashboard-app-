@@ -1,0 +1,665 @@
+{
+  "common": {
+    "welcome": "Bienvenue",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "update": "Mettre à jour",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "skip": "Passer",
+    "continue": "Continuer",
+    "close": "Fermer",
+    "submit": "Soumettre",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "settings": "Paramètres",
+    "profile": "Profil",
+    "logout": "Se déconnecter",
+    "login": "Se connecter",
+    "signup": "S'inscrire"
+  },
+  "auth": {
+    "login": {
+      "title": "Se connecter à WestWP",
+      "description": "Entrez votre adresse e-mail et votre mot de passe pour accéder à votre compte",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "forgotPassword": "Mot de passe oublié ?",
+      "noAccount": "Vous n'avez pas de compte ?",
+      "signUp": "S'inscrire",
+      "signingIn": "Connexion...",
+      "signIn": "Se connecter"
+    },
+    "signup": {
+      "title": "Créer un compte",
+      "description": "Entrez vos informations pour commencer avec WestWP",
+      "name": "Nom complet",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "companyName": "Nom de l'entreprise (Optionnel)",
+      "companyNameHint": "Laissez vide pour rejoindre une organisation existante plus tard",
+      "passwordHint": "Doit contenir au moins 8 caractères avec majuscule, minuscule et chiffre",
+      "hasAccount": "Vous avez déjà un compte ?",
+      "signIn": "Se connecter",
+      "creating": "Création du compte...",
+      "createAccount": "Créer un compte"
+    },
+    "resetPassword": {
+      "title": "Réinitialiser le mot de passe",
+      "description": "Entrez votre adresse e-mail pour recevoir un lien de réinitialisation",
+      "email": "E-mail",
+      "sendLink": "Envoyer le lien de réinitialisation",
+      "sending": "Envoi...",
+      "checkEmail": "Vérifiez votre e-mail",
+      "emailSent": "Nous avons envoyé un lien de réinitialisation à votre adresse e-mail",
+      "setNewPassword": "Définir un nouveau mot de passe",
+      "newPassword": "Nouveau mot de passe",
+      "resetting": "Réinitialisation du mot de passe...",
+      "resetPassword": "Réinitialiser le mot de passe",
+      "success": "Mot de passe réinitialisé avec succès",
+      "redirecting": "Redirection vers la page de connexion..."
+    },
+    "verifyEmail": {
+      "title": "Vérifiez votre e-mail",
+      "description": "Vérifiez votre adresse e-mail pour continuer",
+      "verifying": "Vérification...",
+      "verified": "E-mail vérifié",
+      "success": "Votre e-mail a été vérifié avec succès",
+      "resend": "Renvoyer l'e-mail de vérification",
+      "sending": "Envoi...",
+      "emailSent": "E-mail de vérification envoyé",
+      "checkInbox": "Vérifiez votre boîte de réception pour le lien de vérification"
+    },
+    "mfa": {
+      "title": "Activer l'authentification à deux facteurs",
+      "description": "Ajoutez une couche de sécurité supplémentaire à votre compte",
+      "enable": "Activer MFA",
+      "settingUp": "Configuration...",
+      "verify": "Vérifier la configuration MFA",
+      "description2": "Scannez le code QR et entrez le code de votre application d'authentification",
+      "code": "Code de vérification",
+      "codeHint": "Entrez le code à 6 chiffres de votre application d'authentification",
+      "verifyAndEnable": "Vérifier et activer MFA",
+      "verifying": "Vérification...",
+      "enabled": "MFA activé avec succès",
+      "backupCodes": "Codes de sauvegarde",
+      "backupCodesHint": "Enregistrez ces codes dans un endroit sûr. Vous pouvez les utiliser pour accéder à votre compte si vous perdez votre appareil."
+    }
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "description": "Bienvenue sur votre tableau de bord WestWP. Gérez vos sites, contenu et insights.",
+    "totalSites": "Total Sites",
+    "activeSites": "Sites Actifs",
+    "totalPosts": "Total Articles",
+    "pendingInsights": "Insights en attente",
+    "executions": "Exécutions",
+    "recentActivity": "Activité récente",
+    "quickActions": "Actions rapides",
+    "noActivity": "Aucune activité récente",
+    "connectFirstSite": "Connectez votre premier site pour commencer"
+  },
+  "navigation": {
+    "dashboard": "Tableau de bord",
+    "sites": "Sites",
+    "content": "Contenu",
+    "insights": "Insights",
+    "reports": "Rapports",
+    "settings": "Paramètres"
+  },
+  "integrations": {
+    "title": "Intégrations",
+    "description": "Connectez vos outils d'analyse, SEO et autres pour obtenir de meilleurs insights",
+    "all": "Tous",
+    "connected": "Connecté",
+    "available": "Disponible",
+    "connect": "Connecter",
+    "disconnect": "Déconnecter",
+    "testConnection": "Tester la connexion",
+    "connectionSuccessful": "Test de connexion réussi !",
+    "connectionFailed": "Test de connexion échoué",
+    "disconnectConfirm": "Êtes-vous sûr de vouloir déconnecter cette intégration ?",
+    "loading": "Chargement des intégrations...",
+    "noIntegrations": "Aucune intégration trouvée",
+    "noConnected": "Aucune intégration connectée",
+    "noAvailable": "Aucune intégration disponible",
+    "connectedTo": "Connecté à",
+    "lastSynced": "Dernière synchronisation",
+    "status": {
+      "connected": "Connecté",
+      "error": "Erreur",
+      "disconnected": "Déconnecté"
+    }
+  },
+  "onboarding": {
+    "title": "Bienvenue sur WestWP",
+    "description": "Configurons votre compte en quelques étapes",
+    "welcome": {
+      "title": "Bienvenue sur WestWP !",
+      "description": "Votre plateforme de gestion WordPress alimentée par l'IA. Commençons.",
+      "aiInsights": "Insights alimentés par l'IA",
+      "aiInsightsDesc": "Obtenez des recommandations intelligentes pour le contenu, le SEO et l'optimisation du site alimentées par l'IA.",
+      "multiSite": "Gestion multi-sites",
+      "multiSiteDesc": "Gérez plusieurs sites WordPress depuis un seul tableau de bord. Connectez et surveillez tous vos sites facilement.",
+      "automation": "Actions automatisées",
+      "automationDesc": "Automatisez la création de contenu, la publication et les tâches d'optimisation pour gagner du temps et des efforts.",
+      "security": "Sécurisé et fiable",
+      "securityDesc": "Sécurité de niveau entreprise avec des connexions cryptées et des intégrations API sécurisées.",
+      "getStarted": "Commencer"
+    },
+    "siteConnection": {
+      "title": "Connectez votre premier site",
+      "description": "Connectez votre site WordPress pour commencer à le gérer avec WestWP",
+      "siteInfo": "Informations du site",
+      "siteInfoDesc": "Entrez les détails de votre site WordPress",
+      "domain": "Domaine",
+      "url": "URL du site",
+      "connectionMethod": "Méthode de connexion",
+      "plugin": "Plugin",
+      "apiKey": "Clé API",
+      "oauth": "OAuth",
+      "manual": "Manuel",
+      "pluginDesc": "Connexion par plugin (Recommandé)",
+      "pluginSteps": "Installez le plugin WestWP sur votre site WordPress",
+      "pluginSteps2": "Générez une clé API depuis les paramètres du plugin",
+      "pluginSteps3": "Entrez la clé API ci-dessous",
+      "apiKeyPlaceholder": "Entrez la clé API du plugin",
+      "apiSecret": "Secret API (Optionnel)",
+      "apiSecretPlaceholder": "Entrez le secret API si requis",
+      "restApiDesc": "Connexion REST API",
+      "restApiHint": "Utilisez les identifiants WordPress REST API pour connecter votre site.",
+      "username": "Nom d'utilisateur",
+      "usernamePlaceholder": "Nom d'utilisateur WordPress",
+      "applicationPassword": "Mot de passe d'application",
+      "applicationPasswordPlaceholder": "Mot de passe d'application",
+      "applicationPasswordHint": "Créez un mot de passe d'application dans les paramètres utilisateur WordPress",
+      "oauthDesc": "Connexion OAuth",
+      "oauthHint": "La connexion OAuth sera initiée après avoir cliqué sur Connecter. Vous serez redirigé vers votre hébergeur pour autoriser l'accès.",
+      "manualDesc": "Configuration manuelle",
+      "manualHint": "La configuration manuelle vous permet d'ajouter les détails du site sans connexion automatique. Vous pouvez compléter la connexion plus tard.",
+      "skip": "Passer pour l'instant",
+      "connecting": "Connexion...",
+      "connectSite": "Connecter le site"
+    },
+    "integrationSetup": {
+      "title": "Configurer les intégrations",
+      "description": "Connectez vos outils d'analyse et SEO pour obtenir de meilleurs insights",
+      "recommended": "Intégrations recommandées",
+      "recommendedDesc": "Ces intégrations vous aideront à tirer le meilleur parti de WestWP",
+      "note": "Note : Vous pouvez ajouter plus d'intégrations plus tard depuis la page Paramètres. Ces intégrations recommandées vous aideront à démarrer avec de meilleurs insights et analyses."
+    },
+    "dashboardTour": {
+      "title": "Bienvenue sur votre tableau de bord !",
+      "description": "Voici un aperçu rapide de ce que vous pouvez faire avec WestWP",
+      "dashboardDesc": "Vue d'ensemble de tous vos sites, contenu et insights en un seul endroit",
+      "sitesDesc": "Gérez tous vos sites WordPress, surveillez la santé et suivez les performances",
+      "contentDesc": "Créez, gérez et publiez du contenu avec l'assistance de l'IA",
+      "insightsDesc": "Obtenez des recommandations générées par l'IA pour améliorer le contenu et le SEO",
+      "reportsDesc": "Consultez des rapports d'analyse et de performance détaillés pour vos sites",
+      "settingsDesc": "Configurez votre compte, sites et préférences d'intégration",
+      "quickTips": "Conseils rapides",
+      "tip1": "Connectez plusieurs sites pour les gérer tous depuis un seul tableau de bord",
+      "tip2": "Consultez régulièrement les insights IA pour améliorer votre contenu et votre SEO",
+      "tip3": "Utilisez la section Contenu pour créer et planifier des articles",
+      "tip4": "Consultez les Rapports pour des analyses et statistiques de performance détaillées",
+      "goToDashboard": "Aller au tableau de bord"
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "description": "Gérez les paramètres de votre compte et de votre organisation",
+    "tabs": {
+      "domain": "Domaine",
+      "schedule": "Planification",
+      "email": "E-mail",
+      "language": "Langue",
+      "theme": "Thème"
+    },
+    "theme": {
+      "title": "Préférences de thème",
+      "description": "Personnalisez l'apparence de l'interface",
+      "theme": "Thème",
+      "light": "Clair",
+      "dark": "Sombre",
+      "system": "Système",
+      "currentTheme": "Thème actuel",
+      "description": "Choisissez votre thème préféré. Système correspondra aux paramètres de votre appareil."
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "description": "Gérez vos informations de compte, paramètres de sécurité et préférences",
+    "tabs": {
+      "information": "Informations",
+      "security": "Sécurité",
+      "password": "Mot de passe"
+    },
+    "information": {
+      "title": "Informations du profil",
+      "description": "Mettez à jour vos informations personnelles",
+      "name": "Nom complet",
+      "namePlaceholder": "Entrez votre nom complet",
+      "nameHint": "Ce nom sera affiché dans l'application",
+      "email": "Adresse e-mail",
+      "emailHint": "L'adresse e-mail ne peut pas être modifiée. Contactez le support si vous devez la changer.",
+      "save": "Enregistrer les modifications",
+      "saving": "Enregistrement...",
+      "success": "Profil mis à jour avec succès",
+      "successDescription": "Vos informations de profil ont été mises à jour",
+      "error": "Échec de la mise à jour du profil",
+      "errorDescription": "Veuillez réessayer"
+    },
+    "security": {
+      "title": "Paramètres de sécurité",
+      "description": "Gérez la sécurité de votre compte",
+      "mfa": {
+        "title": "Authentification à deux facteurs",
+        "description": "Ajoutez une couche de sécurité supplémentaire à votre compte",
+        "status": "Statut MFA",
+        "enabled": "Activé",
+        "disabled": "Désactivé",
+        "setup": "Configurer MFA",
+        "manage": "Gérer MFA"
+      },
+      "sessions": {
+        "title": "Sessions actives",
+        "description": "Gérez vos sessions de connexion actives",
+        "noSessions": "Aucune session active",
+        "lastActivity": "Dernière activité",
+        "revoke": "Révoquer",
+        "revokeAll": "Révoquer toutes les sessions",
+        "revokeAllConfirm": "Êtes-vous sûr de vouloir révoquer toutes les sessions ? Vous serez déconnecté."
+      },
+      "password": {
+        "title": "Changer le mot de passe",
+        "description": "Mettez à jour le mot de passe de votre compte",
+        "currentPassword": "Mot de passe actuel",
+        "currentPasswordPlaceholder": "Entrez votre mot de passe actuel",
+        "newPassword": "Nouveau mot de passe",
+        "newPasswordPlaceholder": "Entrez votre nouveau mot de passe",
+        "confirmPassword": "Confirmer le nouveau mot de passe",
+        "confirmPasswordPlaceholder": "Confirmez votre nouveau mot de passe",
+        "passwordHint": "Le mot de passe doit contenir au moins 8 caractères avec majuscule, minuscule et chiffre",
+        "changePassword": "Changer le mot de passe",
+        "changing": "Changement...",
+        "success": "Mot de passe changé avec succès",
+        "successDescription": "Votre mot de passe a été mis à jour",
+        "error": "Échec du changement de mot de passe",
+        "errorDescription": "Veuillez vérifier votre mot de passe actuel et réessayer",
+        "passwordsDoNotMatch": "Les nouveaux mots de passe ne correspondent pas",
+        "validation": {
+          "minLength": "Le mot de passe doit contenir au moins 8 caractères",
+          "uppercase": "Le mot de passe doit contenir au moins une majuscule",
+          "lowercase": "Le mot de passe doit contenir au moins une minuscule",
+          "number": "Le mot de passe doit contenir au moins un chiffre"
+        }
+      }
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "openNotifications": "Ouvrir les notifications",
+    "loading": "Chargement des notifications...",
+    "noNotifications": "Aucune notification",
+    "unread": "non lues",
+    "markAllRead": "Tout marquer comme lu",
+    "markAsRead": "Marquer comme lu",
+    "delete": "Supprimer",
+    "viewAll": "Voir toutes les notifications",
+    "types": {
+      "info": "Information",
+      "success": "Succès",
+      "warning": "Avertissement",
+      "error": "Erreur",
+      "system": "Système"
+    }
+  },
+  "xapplets": {
+    "title": "Xapplets",
+    "description": "Connectez et gérez les workflows Xapplets (n8n) pour l'automatisation",
+    "tabs": {
+      "status": "Connexion",
+      "workflows": "Workflows"
+    },
+    "connection": {
+      "title": "Connecter Xapplets",
+      "description": "Connectez votre instance Xapplets (n8n) pour activer l'automatisation des workflows",
+      "name": "Nom de la connexion",
+      "namePlaceholder": "Entrez le nom de la connexion",
+      "url": "URL Xapplets",
+      "urlPlaceholder": "https://votre-instance-xapplets.com",
+      "urlHint": "Entrez l'URL de votre instance Xapplets (n8n)",
+      "apiKey": "Clé API (Optionnel)",
+      "apiKeyPlaceholder": "Entrez la clé API si requise",
+      "apiKeyHint": "Certaines instances Xapplets nécessitent une clé API pour l'authentification",
+      "testConnection": "Tester la connexion",
+      "testing": "Test en cours...",
+      "testSuccess": "Connexion réussie",
+      "testError": "Échec de la connexion",
+      "connect": "Connecter",
+      "connecting": "Connexion...",
+      "connectError": "Échec de la connexion à Xapplets"
+    },
+    "status": {
+      "title": "Connexion Xapplets",
+      "notConnected": "Xapplets n'est pas connecté",
+      "connectNow": "Connecter Xapplets",
+      "lastSync": "Dernière synchronisation",
+      "never": "Jamais",
+      "refresh": "Actualiser",
+      "openXapplets": "Ouvrir Xapplets",
+      "status": {
+        "connected": "Connecté",
+        "disconnected": "Déconnecté",
+        "error": "Erreur"
+      }
+    },
+    "workflows": {
+      "title": "Workflows",
+      "description": "Gérez et surveillez les workflows Xapplets",
+      "noWorkflows": "Aucun workflow trouvé",
+      "type": "Type",
+      "status": "Statut",
+      "executions": "Exécutions",
+      "lastExecuted": "Dernière exécution",
+      "execute": "Exécuter",
+      "executing": "Exécution...",
+      "executeSuccess": "Workflow exécuté avec succès",
+      "executeError": "Échec de l'exécution du workflow",
+      "toggleError": "Échec du basculement du workflow",
+      "types": {
+        "data_collection": "Collecte de données",
+        "alert": "Alerte",
+        "report_generation": "Génération de rapport",
+        "event_driven": "Événement",
+        "custom": "Personnalisé"
+      },
+      "status": {
+        "active": "Actif",
+        "inactive": "Inactif",
+        "error": "Erreur"
+      }
+    }
+  },
+  "analytics": {
+    "title": "Analyses",
+    "description": "Analyses avancées et surveillance des performances",
+    "selectSite": "Sélectionner un site",
+    "allSites": "Tous les sites",
+    "tabs": {
+      "overview": "Vue d'ensemble",
+      "performance": "Performances",
+      "traffic": "Trafic"
+    },
+    "coreWebVitals": {
+      "title": "Core Web Vitals",
+      "description": "Mesures de l'expérience utilisateur sur votre site",
+      "noData": "Aucune donnée Core Web Vitals disponible",
+      "lcp": "LCP",
+      "lcpDescription": "Largest Contentful Paint - performance de chargement",
+      "fid": "FID",
+      "fidDescription": "First Input Delay - interactivité",
+      "cls": "CLS",
+      "clsDescription": "Cumulative Layout Shift - stabilité visuelle",
+      "inp": "INP",
+      "inpDescription": "Interaction to Next Paint - réactivité",
+      "deviceType": "Type d'appareil",
+      "device": {
+        "mobile": "Mobile",
+        "desktop": "Bureau"
+      },
+      "status": {
+        "good": "Bon",
+        "needs-improvement": "À améliorer",
+        "poor": "Mauvais"
+      }
+    },
+    "performance": {
+      "chartTitle": "Métriques de performance",
+      "chartDescription": "Suivez les métriques de performance dans le temps",
+      "noData": "Aucune donnée de performance disponible",
+      "allDevices": "Tous les appareils",
+      "mobile": "Mobile",
+      "desktop": "Bureau",
+      "metrics": {
+        "pageLoadTime": "Temps de chargement de la page",
+        "ttfb": "Time to First Byte",
+        "domContentLoaded": "DOM Content Loaded",
+        "fullyLoaded": "Entièrement chargé"
+      }
+    },
+    "traffic": {
+      "chartTitle": "Analyse du trafic",
+      "chartDescription": "Analysez les modèles et tendances du trafic",
+      "noData": "Aucune donnée de trafic disponible",
+      "metrics": {
+        "sessions": "Sessions",
+        "pageviews": "Pages vues",
+        "uniqueVisitors": "Visiteurs uniques"
+      }
+    }
+  },
+  "seo": {
+    "title": "Performance SEO",
+    "description": "Suivez les performances SEO, les mots-clés et la visibilité de recherche",
+    "selectSite": "Sélectionner un site",
+    "allSites": "Tous les sites",
+    "tabs": {
+      "overview": "Vue d'ensemble",
+      "keywords": "Mots-clés",
+      "visibility": "Visibilité",
+      "technical": "Technique"
+    },
+    "score": {
+      "title": "Score SEO",
+      "description": "Score de santé SEO global et répartition",
+      "noData": "Aucune donnée de score SEO disponible",
+      "overall": "Global",
+      "overallDescription": "Score SEO combiné",
+      "technical": "Technique",
+      "technicalDescription": "Santé SEO technique",
+      "content": "Contenu",
+      "contentDescription": "Qualité et optimisation du contenu",
+      "authority": "Autorité",
+      "authorityDescription": "Autorité du domaine et de la page",
+      "lastMeasured": "Dernière mesure"
+    },
+    "keywords": {
+      "title": "Suivi des mots-clés",
+      "description": "Suivez les classements et performances des mots-clés",
+      "searchPlaceholder": "Rechercher des mots-clés...",
+      "noKeywords": "Aucun mot-clé suivi",
+      "keyword": "Mot-clé",
+      "currentRanking": "Actuel",
+      "previousRanking": "Précédent",
+      "change": "Changement",
+      "searchVolume": "Volume de recherche",
+      "competition": "Concurrence",
+      "notRanked": "Non classé"
+    },
+    "visibility": {
+      "chartTitle": "Visibilité de recherche",
+      "chartDescription": "Suivez les tendances de visibilité de recherche dans le temps",
+      "noData": "Aucune donnée de visibilité disponible",
+      "visibilityScore": "Score de visibilité",
+      "rankingKeywords": "Mots-clés classés"
+    },
+    "technical": {
+      "title": "Problèmes SEO techniques",
+      "description": "Surveillez la santé SEO technique et les problèmes",
+      "noIssues": "Aucun problème SEO technique trouvé",
+      "affectedUrls": "URLs affectées",
+      "severity": {
+        "critical": "Critique",
+        "high": "Élevé",
+        "medium": "Moyen",
+        "low": "Faible"
+      },
+      "category": {
+        "crawlability": "Explorabilité",
+        "indexability": "Indexabilité",
+        "mobile": "Mobile",
+        "speed": "Vitesse",
+        "security": "Sécurité"
+      }
+    }
+  },
+  "webhooks": {
+    "title": "Webhooks",
+    "description": "Configurez et gérez les points de terminaison webhook pour les intégrations externes",
+    "createWebhook": "Créer un Webhook",
+    "createFirstWebhook": "Créer votre premier webhook",
+    "noWebhooks": "Aucun webhook configuré",
+    "name": "Nom",
+    "url": "URL",
+    "events": "Événements",
+    "status": "Statut",
+    "lastTriggered": "Dernier déclenchement",
+    "actions": "Actions",
+    "enabled": "Activé",
+    "disabled": "Désactivé",
+    "never": "Jamais",
+    "view": "Voir",
+    "logs": "Journaux",
+    "test": "Tester",
+    "testing": "Test en cours...",
+    "testResult": "Résultat du test",
+    "success": "Succès",
+    "failed": "Échoué",
+    "editWebhook": "Modifier le Webhook",
+    "editDescription": "Mettre à jour la configuration du webhook",
+    "back": "Retour",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "deleteConfirmTitle": "Supprimer le Webhook?",
+    "deleteConfirmDescription": "Êtes-vous sûr de vouloir supprimer ce webhook? Cette action ne peut pas être annulée.",
+    "toggleError": "Échec de la bascule du webhook",
+    "deleteError": "Échec de la suppression du webhook",
+    "loadError": "Échec du chargement du webhook",
+    "notFound": "Webhook introuvable",
+    "createDescription": "Créer un nouveau point de terminaison webhook",
+    "form": {
+      "title": "Configuration du Webhook",
+      "description": "Configurez votre point de terminaison webhook",
+      "name": "Nom",
+      "namePlaceholder": "Entrez le nom du webhook",
+      "url": "URL du Webhook",
+      "urlPlaceholder": "https://votre-endpoint.com/webhook",
+      "urlHint": "Entrez l'URL où les événements webhook seront envoyés",
+      "method": "Méthode HTTP",
+      "payloadFormat": "Format de charge utile",
+      "events": "Événements",
+      "eventsHint": "Sélectionnez les événements qui déclencheront ce webhook",
+      "site": "Site",
+      "allSites": "Tous les sites",
+      "secret": "Clé secrète",
+      "secretPlaceholder": "Entrez la clé secrète pour la vérification de signature",
+      "secretHint": "Optionnel: Clé secrète pour la vérification de signature webhook",
+      "save": "Enregistrer",
+      "saving": "Enregistrement...",
+      "saveError": "Échec de l'enregistrement du webhook",
+      "loadError": "Échec du chargement du webhook"
+    }
+  },
+  "billing": {
+    "title": "Facturation et Plans",
+    "description": "Gérez votre abonnement, facturation et utilisation",
+    "currentPlan": "Plan Actuel",
+    "nextBilling": "Prochaine Facturation",
+    "periodEnd": "Fin de Période",
+    "renewsOn": "Renouvelle le",
+    "dueOn": "Échéance le",
+    "noUpcomingInvoice": "Aucune facture à venir",
+    "cancelsAtPeriodEnd": "Annule à la fin de la période",
+    "tabs": {
+      "overview": "Vue d'ensemble",
+      "plans": "Plans",
+      "usage": "Utilisation",
+      "invoices": "Factures",
+      "payment": "Moyens de Paiement"
+    },
+    "status": {
+      "active": "Actif",
+      "past_due": "En Retard",
+      "canceled": "Annulé",
+      "trialing": "Essai",
+      "incomplete": "Incomplet"
+    },
+    "plans": {
+      "popular": "Populaire",
+      "month": "mois",
+      "year": "an",
+      "sites": "Sites",
+      "aiCredits": "Crédits IA",
+      "integrations": "Intégrations",
+      "unlimited": "Illimité",
+      "currentPlan": "Plan Actuel",
+      "upgrade": "Mettre à Niveau",
+      "upgrading": "Mise à niveau...",
+      "upgradeSuccess": "Plan mis à niveau avec succès",
+      "upgradeError": "Échec de la mise à niveau du plan"
+    },
+    "usage": {
+      "title": "Suivi de l'Utilisation",
+      "description": "Suivez votre utilisation sur toutes les fonctionnalités",
+      "noData": "Aucune donnée d'utilisation disponible",
+      "sites": "Sites",
+      "aiCredits": "Crédits IA",
+      "integrations": "Intégrations",
+      "storage": "Stockage",
+      "apiCalls": "Appels API",
+      "unlimited": "Illimité",
+      "resetsOn": "Réinitialise le"
+    },
+    "invoices": {
+      "title": "Historique de Facturation",
+      "description": "Consultez et téléchargez vos factures",
+      "noInvoices": "Aucune facture trouvée",
+      "number": "Facture #",
+      "date": "Date",
+      "amount": "Montant",
+      "status": "Statut",
+      "period": "Période",
+      "actions": "Actions",
+      "download": "Télécharger",
+      "downloadError": "Échec du téléchargement de la facture",
+      "status": {
+        "paid": "Payé",
+        "pending": "En Attente",
+        "failed": "Échoué",
+        "void": "Annulé"
+      }
+    },
+    "paymentMethods": {
+      "title": "Moyens de Paiement",
+      "description": "Gérez vos moyens de paiement",
+      "noPaymentMethods": "Aucun moyen de paiement ajouté",
+      "addPaymentMethod": "Ajouter un Moyen de Paiement",
+      "addPaymentMethodHint": "La gestion des moyens de paiement sera gérée par Stripe checkout",
+      "default": "Par Défaut",
+      "expires": "Expire",
+      "setDefault": "Définir par Défaut",
+      "setDefaultError": "Échec de la définition du moyen de paiement par défaut",
+      "deleteConfirmTitle": "Supprimer le Moyen de Paiement?",
+      "deleteConfirmDescription": "Êtes-vous sûr de vouloir supprimer ce moyen de paiement?",
+      "deleteError": "Échec de la suppression du moyen de paiement",
+      "cancel": "Annuler",
+      "delete": "Supprimer"
+    }
+  },
+  "errors": {
+    "networkError": "Erreur réseau - vérifiez votre connexion",
+    "unauthorized": "Accès non autorisé",
+    "notFound": "Ressource non trouvée",
+    "serverError": "Erreur serveur - réessayez plus tard",
+    "validationError": "Erreur de validation",
+    "unknownError": "Une erreur inconnue s'est produite"
+  }
+}

@@ -1,0 +1,665 @@
+{
+  "common": {
+    "welcome": "Welkom",
+    "loading": "Laden...",
+    "error": "Fout",
+    "success": "Succes",
+    "cancel": "Annuleren",
+    "save": "Opslaan",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "create": "Aanmaken",
+    "update": "Bijwerken",
+    "back": "Terug",
+    "next": "Volgende",
+    "previous": "Vorige",
+    "skip": "Overslaan",
+    "continue": "Doorgaan",
+    "close": "Sluiten",
+    "submit": "Verzenden",
+    "search": "Zoeken",
+    "filter": "Filteren",
+    "settings": "Instellingen",
+    "profile": "Profiel",
+    "logout": "Uitloggen",
+    "login": "Inloggen",
+    "signup": "Registreren"
+  },
+  "auth": {
+    "login": {
+      "title": "Inloggen bij WestWP",
+      "description": "Voer uw e-mailadres en wachtwoord in om toegang te krijgen tot uw account",
+      "email": "E-mail",
+      "password": "Wachtwoord",
+      "forgotPassword": "Wachtwoord vergeten?",
+      "noAccount": "Heeft u nog geen account?",
+      "signUp": "Registreren",
+      "signingIn": "Inloggen...",
+      "signIn": "Inloggen"
+    },
+    "signup": {
+      "title": "Account aanmaken",
+      "description": "Voer uw gegevens in om te beginnen met WestWP",
+      "name": "Volledige naam",
+      "email": "E-mail",
+      "password": "Wachtwoord",
+      "companyName": "Bedrijfsnaam (Optioneel)",
+      "companyNameHint": "Laat leeg om later bij een bestaande organisatie te voegen",
+      "passwordHint": "Moet minimaal 8 tekens bevatten met hoofdletter, kleine letter en cijfer",
+      "hasAccount": "Heeft u al een account?",
+      "signIn": "Inloggen",
+      "creating": "Account aanmaken...",
+      "createAccount": "Account aanmaken"
+    },
+    "resetPassword": {
+      "title": "Wachtwoord opnieuw instellen",
+      "description": "Voer uw e-mailadres in om een wachtwoord reset link te ontvangen",
+      "email": "E-mail",
+      "sendLink": "Verstuur reset link",
+      "sending": "Verzenden...",
+      "checkEmail": "Controleer uw e-mail",
+      "emailSent": "We hebben een wachtwoord reset link naar uw e-mailadres verzonden",
+      "setNewPassword": "Nieuw wachtwoord instellen",
+      "newPassword": "Nieuw wachtwoord",
+      "resetting": "Wachtwoord opnieuw instellen...",
+      "resetPassword": "Wachtwoord opnieuw instellen",
+      "success": "Wachtwoord succesvol opnieuw ingesteld",
+      "redirecting": "Doorverwijzen naar inlogpagina..."
+    },
+    "verifyEmail": {
+      "title": "Verifieer uw e-mail",
+      "description": "Verifieer uw e-mailadres om door te gaan",
+      "verifying": "Verifiëren...",
+      "verified": "E-mail geverifieerd",
+      "success": "Uw e-mail is succesvol geverifieerd",
+      "resend": "Verificatie e-mail opnieuw verzenden",
+      "sending": "Verzenden...",
+      "emailSent": "Verificatie e-mail verzonden",
+      "checkInbox": "Controleer uw inbox voor de verificatielink"
+    },
+    "mfa": {
+      "title": "Twee-factor authenticatie inschakelen",
+      "description": "Voeg een extra beveiligingslaag toe aan uw account",
+      "enable": "MFA inschakelen",
+      "settingUp": "Instellen...",
+      "verify": "MFA-installatie verifiëren",
+      "description2": "Scan de QR-code en voer de code van uw authenticator-app in",
+      "code": "Verificatiecode",
+      "codeHint": "Voer de 6-cijferige code van uw authenticator-app in",
+      "verifyAndEnable": "Verifiëren en MFA inschakelen",
+      "verifying": "Verifiëren...",
+      "enabled": "MFA succesvol ingeschakeld",
+      "backupCodes": "Back-upcodes",
+      "backupCodesHint": "Bewaar deze codes op een veilige plek. U kunt ze gebruiken om toegang te krijgen tot uw account als u uw apparaat verliest."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "Welkom bij uw WestWP dashboard. Beheer uw sites, content en inzichten.",
+    "totalSites": "Totaal Sites",
+    "activeSites": "Actieve Sites",
+    "totalPosts": "Totaal Berichten",
+    "pendingInsights": "Openstaande Inzichten",
+    "executions": "Uitvoeringen",
+    "recentActivity": "Recente Activiteit",
+    "quickActions": "Snelle Acties",
+    "noActivity": "Geen recente activiteit",
+    "connectFirstSite": "Verbind uw eerste site om te beginnen"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "sites": "Sites",
+    "content": "Content",
+    "insights": "Inzichten",
+    "reports": "Rapporten",
+    "settings": "Instellingen"
+  },
+  "integrations": {
+    "title": "Integraties",
+    "description": "Verbind uw analytics, SEO en andere tools voor betere inzichten",
+    "all": "Alle",
+    "connected": "Verbonden",
+    "available": "Beschikbaar",
+    "connect": "Verbinden",
+    "disconnect": "Verbinding verbreken",
+    "testConnection": "Verbinding testen",
+    "connectionSuccessful": "Verbindingstest succesvol!",
+    "connectionFailed": "Verbindingstest mislukt",
+    "disconnectConfirm": "Weet u zeker dat u deze integratie wilt verbreken?",
+    "loading": "Integraties laden...",
+    "noIntegrations": "Geen integraties gevonden",
+    "noConnected": "Geen verbonden integraties",
+    "noAvailable": "Geen beschikbare integraties",
+    "connectedTo": "Verbonden met",
+    "lastSynced": "Laatst gesynchroniseerd",
+    "status": {
+      "connected": "Verbonden",
+      "error": "Fout",
+      "disconnected": "Verbinding verbroken"
+    }
+  },
+  "onboarding": {
+    "title": "Welkom bij WestWP",
+    "description": "Laten we u in een paar stappen opzetten",
+    "welcome": {
+      "title": "Welkom bij WestWP!",
+      "description": "Uw AI-gestuurd WordPress beheerplatform. Laten we u op weg helpen.",
+      "aiInsights": "AI-gestuurde Inzichten",
+      "aiInsightsDesc": "Krijg intelligente aanbevelingen voor content, SEO en site-optimalisatie aangedreven door AI.",
+      "multiSite": "Multi-Site Beheer",
+      "multiSiteDesc": "Beheer meerdere WordPress sites vanuit één dashboard. Verbind en monitor al uw sites eenvoudig.",
+      "automation": "Geautomatiseerde Acties",
+      "automationDesc": "Automatiseer contentcreatie, publicatie en optimalisatietaken om tijd en moeite te besparen.",
+      "security": "Veilig & Betrouwbaar",
+      "securityDesc": "Enterprise-grade beveiliging met versleutelde verbindingen en veilige API-integraties.",
+      "getStarted": "Aan de slag"
+    },
+    "siteConnection": {
+      "title": "Verbind Uw Eerste Site",
+      "description": "Verbind uw WordPress site om deze te beheren met WestWP",
+      "siteInfo": "Site-informatie",
+      "siteInfoDesc": "Voer uw WordPress sitegegevens in",
+      "domain": "Domein",
+      "url": "Site URL",
+      "connectionMethod": "Verbindingsmethode",
+      "plugin": "Plugin",
+      "apiKey": "API-sleutel",
+      "oauth": "OAuth",
+      "manual": "Handmatig",
+      "pluginDesc": "Plugin-verbinding (Aanbevolen)",
+      "pluginSteps": "Installeer de WestWP plugin op uw WordPress site",
+      "pluginSteps2": "Genereer een API-sleutel vanuit de plugin-instellingen",
+      "pluginSteps3": "Voer de API-sleutel hieronder in",
+      "apiKeyPlaceholder": "Voer API-sleutel van plugin in",
+      "apiSecret": "API Secret (Optioneel)",
+      "apiSecretPlaceholder": "Voer API secret in indien vereist",
+      "restApiDesc": "REST API-verbinding",
+      "restApiHint": "Gebruik WordPress REST API-referenties om uw site te verbinden.",
+      "username": "Gebruikersnaam",
+      "usernamePlaceholder": "WordPress gebruikersnaam",
+      "applicationPassword": "Applicatiewachtwoord",
+      "applicationPasswordPlaceholder": "Applicatiewachtwoord",
+      "applicationPasswordHint": "Maak een applicatiewachtwoord aan in WordPress gebruikersinstellingen",
+      "oauthDesc": "OAuth-verbinding",
+      "oauthHint": "OAuth-verbinding wordt gestart nadat u op Verbinden klikt. U wordt doorgestuurd naar uw hostingprovider om toegang te autoriseren.",
+      "manualDesc": "Handmatige Configuratie",
+      "manualHint": "Handmatige configuratie stelt u in staat om sitegegevens toe te voegen zonder automatische verbinding. U kunt de verbinding later voltooien.",
+      "skip": "Nu overslaan",
+      "connecting": "Verbinden...",
+      "connectSite": "Site Verbinden"
+    },
+    "integrationSetup": {
+      "title": "Integraties Instellen",
+      "description": "Verbind uw analytics en SEO-tools voor betere inzichten",
+      "recommended": "Aanbevolen Integraties",
+      "recommendedDesc": "Deze integraties helpen u het meeste uit WestWP te halen",
+      "note": "Opmerking: U kunt later meer integraties toevoegen vanuit de Instellingen pagina. Deze aanbevolen integraties helpen u op weg met betere inzichten en analytics."
+    },
+    "dashboardTour": {
+      "title": "Welkom bij Uw Dashboard!",
+      "description": "Hier is een snel overzicht van wat u kunt doen met WestWP",
+      "dashboardDesc": "Overzicht van al uw sites, content en inzichten op één plek",
+      "sitesDesc": "Beheer al uw WordPress sites, monitor gezondheid en volg prestaties",
+      "contentDesc": "Maak, beheer en publiceer content met AI-gestuurde ondersteuning",
+      "insightsDesc": "Krijg AI-gegenereerde aanbevelingen voor content- en SEO-verbeteringen",
+      "reportsDesc": "Bekijk gedetailleerde analytics en prestatie rapporten voor uw sites",
+      "settingsDesc": "Configureer uw account, sites en integratievoorkeuren",
+      "quickTips": "Snelle Tips",
+      "tip1": "Verbind meerdere sites om ze allemaal vanuit één dashboard te beheren",
+      "tip2": "Bekijk AI-inzichten regelmatig om uw content en SEO te verbeteren",
+      "tip3": "Gebruik de Content sectie om berichten aan te maken en te plannen",
+      "tip4": "Bekijk Rapporten voor gedetailleerde analytics en prestatiestatistieken",
+      "goToDashboard": "Ga naar Dashboard"
+    }
+  },
+  "settings": {
+    "title": "Instellingen",
+    "description": "Beheer uw account- en organisatie-instellingen",
+    "tabs": {
+      "domain": "Domein",
+      "schedule": "Schema",
+      "email": "E-mail",
+      "language": "Taal",
+      "theme": "Thema"
+    },
+    "theme": {
+      "title": "Thema-voorkeuren",
+      "description": "Pas het uiterlijk van de interface aan",
+      "theme": "Thema",
+      "light": "Licht",
+      "dark": "Donker",
+      "system": "Systeem",
+      "currentTheme": "Huidig thema",
+      "description": "Kies uw voorkeursthema. Systeem komt overeen met de instellingen van uw apparaat."
+    }
+  },
+  "profile": {
+    "title": "Profiel",
+    "description": "Beheer uw accountinformatie, beveiligingsinstellingen en voorkeuren",
+    "tabs": {
+      "information": "Informatie",
+      "security": "Beveiliging",
+      "password": "Wachtwoord"
+    },
+    "information": {
+      "title": "Profielinformatie",
+      "description": "Werk uw persoonlijke gegevens bij",
+      "name": "Volledige naam",
+      "namePlaceholder": "Voer uw volledige naam in",
+      "nameHint": "Deze naam wordt weergegeven in de applicatie",
+      "email": "E-mailadres",
+      "emailHint": "E-mailadres kan niet worden gewijzigd. Neem contact op met ondersteuning als u het moet wijzigen.",
+      "save": "Wijzigingen opslaan",
+      "saving": "Opslaan...",
+      "success": "Profiel succesvol bijgewerkt",
+      "successDescription": "Uw profielinformatie is bijgewerkt",
+      "error": "Profiel bijwerken mislukt",
+      "errorDescription": "Probeer het opnieuw"
+    },
+    "security": {
+      "title": "Beveiligingsinstellingen",
+      "description": "Beheer uw accountbeveiliging",
+      "mfa": {
+        "title": "Twee-factor authenticatie",
+        "description": "Voeg een extra beveiligingslaag toe aan uw account",
+        "status": "MFA-status",
+        "enabled": "Ingeschakeld",
+        "disabled": "Uitgeschakeld",
+        "setup": "MFA instellen",
+        "manage": "MFA beheren"
+      },
+      "sessions": {
+        "title": "Actieve sessies",
+        "description": "Beheer uw actieve inlogsessies",
+        "noSessions": "Geen actieve sessies",
+        "lastActivity": "Laatste activiteit",
+        "revoke": "Intrekken",
+        "revokeAll": "Alle sessies intrekken",
+        "revokeAllConfirm": "Weet u zeker dat u alle sessies wilt intrekken? U wordt uitgelogd."
+      },
+      "password": {
+        "title": "Wachtwoord wijzigen",
+        "description": "Werk het wachtwoord van uw account bij",
+        "currentPassword": "Huidig wachtwoord",
+        "currentPasswordPlaceholder": "Voer uw huidige wachtwoord in",
+        "newPassword": "Nieuw wachtwoord",
+        "newPasswordPlaceholder": "Voer uw nieuwe wachtwoord in",
+        "confirmPassword": "Bevestig nieuw wachtwoord",
+        "confirmPasswordPlaceholder": "Bevestig uw nieuwe wachtwoord",
+        "passwordHint": "Wachtwoord moet minimaal 8 tekens bevatten met hoofdletter, kleine letter en cijfer",
+        "changePassword": "Wachtwoord wijzigen",
+        "changing": "Wijzigen...",
+        "success": "Wachtwoord succesvol gewijzigd",
+        "successDescription": "Uw wachtwoord is bijgewerkt",
+        "error": "Wachtwoord wijzigen mislukt",
+        "errorDescription": "Controleer uw huidige wachtwoord en probeer het opnieuw",
+        "passwordsDoNotMatch": "Nieuwe wachtwoorden komen niet overeen",
+        "validation": {
+          "minLength": "Wachtwoord moet minimaal 8 tekens bevatten",
+          "uppercase": "Wachtwoord moet minimaal één hoofdletter bevatten",
+          "lowercase": "Wachtwoord moet minimaal één kleine letter bevatten",
+          "number": "Wachtwoord moet minimaal één cijfer bevatten"
+        }
+      }
+    }
+  },
+  "notifications": {
+    "title": "Meldingen",
+    "openNotifications": "Meldingen openen",
+    "loading": "Meldingen laden...",
+    "noNotifications": "Geen meldingen",
+    "unread": "ongelezen",
+    "markAllRead": "Alles als gelezen markeren",
+    "markAsRead": "Als gelezen markeren",
+    "delete": "Verwijderen",
+    "viewAll": "Alle meldingen bekijken",
+    "types": {
+      "info": "Informatie",
+      "success": "Succes",
+      "warning": "Waarschuwing",
+      "error": "Fout",
+      "system": "Systeem"
+    }
+  },
+  "xapplets": {
+    "title": "Xapplets",
+    "description": "Verbind en beheer Xapplets (n8n) workflows voor automatisering",
+    "tabs": {
+      "status": "Verbinding",
+      "workflows": "Workflows"
+    },
+    "connection": {
+      "title": "Xapplets Verbinden",
+      "description": "Verbind uw Xapplets (n8n) instantie om workflow-automatisering in te schakelen",
+      "name": "Verbindingsnaam",
+      "namePlaceholder": "Voer verbindingsnaam in",
+      "url": "Xapplets URL",
+      "urlPlaceholder": "https://uw-xapplets-instantie.com",
+      "urlHint": "Voer de URL van uw Xapplets (n8n) instantie in",
+      "apiKey": "API-sleutel (Optioneel)",
+      "apiKeyPlaceholder": "Voer API-sleutel in indien vereist",
+      "apiKeyHint": "Sommige Xapplets instanties vereisen een API-sleutel voor authenticatie",
+      "testConnection": "Verbinding Testen",
+      "testing": "Testen...",
+      "testSuccess": "Verbinding succesvol",
+      "testError": "Verbinding mislukt",
+      "connect": "Verbinden",
+      "connecting": "Verbinden...",
+      "connectError": "Verbinding met Xapplets mislukt"
+    },
+    "status": {
+      "title": "Xapplets Verbinding",
+      "notConnected": "Xapplets is niet verbonden",
+      "connectNow": "Xapplets Verbinden",
+      "lastSync": "Laatste Synchronisatie",
+      "never": "Nooit",
+      "refresh": "Vernieuwen",
+      "openXapplets": "Xapplets Openen",
+      "status": {
+        "connected": "Verbonden",
+        "disconnected": "Verbinding verbroken",
+        "error": "Fout"
+      }
+    },
+    "workflows": {
+      "title": "Workflows",
+      "description": "Beheer en monitor Xapplets workflows",
+      "noWorkflows": "Geen workflows gevonden",
+      "type": "Type",
+      "status": "Status",
+      "executions": "Uitvoeringen",
+      "lastExecuted": "Laatst Uitgevoerd",
+      "execute": "Uitvoeren",
+      "executing": "Uitvoeren...",
+      "executeSuccess": "Workflow succesvol uitgevoerd",
+      "executeError": "Workflow uitvoeren mislukt",
+      "toggleError": "Workflow wisselen mislukt",
+      "types": {
+        "data_collection": "Gegevensverzameling",
+        "alert": "Waarschuwing",
+        "report_generation": "Rapportgeneratie",
+        "event_driven": "Gebeurtenis",
+        "custom": "Aangepast"
+      },
+      "status": {
+        "active": "Actief",
+        "inactive": "Inactief",
+        "error": "Fout"
+      }
+    }
+  },
+  "analytics": {
+    "title": "Analytics",
+    "description": "Geavanceerde analytics en prestatiebewaking",
+    "selectSite": "Selecteer Site",
+    "allSites": "Alle Sites",
+    "tabs": {
+      "overview": "Overzicht",
+      "performance": "Prestaties",
+      "traffic": "Verkeer"
+    },
+    "coreWebVitals": {
+      "title": "Core Web Vitals",
+      "description": "Metingen van gebruikerservaring op uw site",
+      "noData": "Geen Core Web Vitals gegevens beschikbaar",
+      "lcp": "LCP",
+      "lcpDescription": "Largest Contentful Paint - laadprestaties",
+      "fid": "FID",
+      "fidDescription": "First Input Delay - interactiviteit",
+      "cls": "CLS",
+      "clsDescription": "Cumulative Layout Shift - visuele stabiliteit",
+      "inp": "INP",
+      "inpDescription": "Interaction to Next Paint - responsiviteit",
+      "deviceType": "Apparaattype",
+      "device": {
+        "mobile": "Mobiel",
+        "desktop": "Desktop"
+      },
+      "status": {
+        "good": "Goed",
+        "needs-improvement": "Moet verbeteren",
+        "poor": "Slecht"
+      }
+    },
+    "performance": {
+      "chartTitle": "Prestatiemetingen",
+      "chartDescription": "Volg prestatiemetingen in de loop van de tijd",
+      "noData": "Geen prestatiegegevens beschikbaar",
+      "allDevices": "Alle Apparaten",
+      "mobile": "Mobiel",
+      "desktop": "Desktop",
+      "metrics": {
+        "pageLoadTime": "Pagina Laadtijd",
+        "ttfb": "Time to First Byte",
+        "domContentLoaded": "DOM Content Loaded",
+        "fullyLoaded": "Volledig Geladen"
+      }
+    },
+    "traffic": {
+      "chartTitle": "Verkeersanalyse",
+      "chartDescription": "Analyseer verkeerspatronen en trends",
+      "noData": "Geen verkeersgegevens beschikbaar",
+      "metrics": {
+        "sessions": "Sessies",
+        "pageviews": "Paginaweergaven",
+        "uniqueVisitors": "Unieke Bezoekers"
+      }
+    }
+  },
+  "seo": {
+    "title": "SEO Prestaties",
+    "description": "Volg SEO-prestaties, zoekwoorden en zoekzichtbaarheid",
+    "selectSite": "Selecteer Site",
+    "allSites": "Alle Sites",
+    "tabs": {
+      "overview": "Overzicht",
+      "keywords": "Zoekwoorden",
+      "visibility": "Zichtbaarheid",
+      "technical": "Technisch"
+    },
+    "score": {
+      "title": "SEO Score",
+      "description": "Algehele SEO-gezondheidsscore en uitsplitsing",
+      "noData": "Geen SEO-score gegevens beschikbaar",
+      "overall": "Algemeen",
+      "overallDescription": "Gecombineerde SEO-score",
+      "technical": "Technisch",
+      "technicalDescription": "Technische SEO-gezondheid",
+      "content": "Content",
+      "contentDescription": "Contentkwaliteit en optimalisatie",
+      "authority": "Autoriteit",
+      "authorityDescription": "Domein- en pagina-autoriteit",
+      "lastMeasured": "Laatst Gemeten"
+    },
+    "keywords": {
+      "title": "Zoekwoord Tracking",
+      "description": "Volg zoekwoord rankings en prestaties",
+      "searchPlaceholder": "Zoekwoorden zoeken...",
+      "noKeywords": "Geen zoekwoorden gevolgd",
+      "keyword": "Zoekwoord",
+      "currentRanking": "Huidig",
+      "previousRanking": "Vorige",
+      "change": "Wijziging",
+      "searchVolume": "Zoekvolume",
+      "competition": "Concurrentie",
+      "notRanked": "Niet Gerangschikt"
+    },
+    "visibility": {
+      "chartTitle": "Zoekzichtbaarheid",
+      "chartDescription": "Volg zoekzichtbaarheidstrends in de loop van de tijd",
+      "noData": "Geen zichtbaarheidsgegevens beschikbaar",
+      "visibilityScore": "Zichtbaarheidsscore",
+      "rankingKeywords": "Ranglijst Zoekwoorden"
+    },
+    "technical": {
+      "title": "Technische SEO-problemen",
+      "description": "Monitor technische SEO-gezondheid en problemen",
+      "noIssues": "Geen technische SEO-problemen gevonden",
+      "affectedUrls": "aangetaste URLs",
+      "severity": {
+        "critical": "Kritiek",
+        "high": "Hoog",
+        "medium": "Gemiddeld",
+        "low": "Laag"
+      },
+      "category": {
+        "crawlability": "Crawlbaarheid",
+        "indexability": "Indexeerbaarheid",
+        "mobile": "Mobiel",
+        "speed": "Snelheid",
+        "security": "Beveiliging"
+      }
+    }
+  },
+  "webhooks": {
+    "title": "Webhooks",
+    "description": "Configureer en beheren van webhook endpoints voor externe integraties",
+    "createWebhook": "Webhook Maken",
+    "createFirstWebhook": "Maak uw eerste webhook",
+    "noWebhooks": "Geen webhooks geconfigureerd",
+    "name": "Naam",
+    "url": "URL",
+    "events": "Gebeurtenissen",
+    "status": "Status",
+    "lastTriggered": "Laatst Geactiveerd",
+    "actions": "Acties",
+    "enabled": "Ingeschakeld",
+    "disabled": "Uitgeschakeld",
+    "never": "Nooit",
+    "view": "Bekijken",
+    "logs": "Logboeken",
+    "test": "Testen",
+    "testing": "Testen...",
+    "testResult": "Testresultaat",
+    "success": "Succes",
+    "failed": "Mislukt",
+    "editWebhook": "Webhook Bewerken",
+    "editDescription": "Webhook configuratie bijwerken",
+    "back": "Terug",
+    "cancel": "Annuleren",
+    "delete": "Verwijderen",
+    "deleteConfirmTitle": "Webhook Verwijderen?",
+    "deleteConfirmDescription": "Weet u zeker dat u deze webhook wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt.",
+    "toggleError": "Webhook wisselen mislukt",
+    "deleteError": "Webhook verwijderen mislukt",
+    "loadError": "Webhook laden mislukt",
+    "notFound": "Webhook niet gevonden",
+    "createDescription": "Nieuw webhook endpoint maken",
+    "form": {
+      "title": "Webhook Configuratie",
+      "description": "Configureer uw webhook endpoint",
+      "name": "Naam",
+      "namePlaceholder": "Voer webhook naam in",
+      "url": "Webhook URL",
+      "urlPlaceholder": "https://uw-endpoint.com/webhook",
+      "urlHint": "Voer de URL in waar webhook gebeurtenissen worden verzonden",
+      "method": "HTTP Methode",
+      "payloadFormat": "Payload Formaat",
+      "events": "Gebeurtenissen",
+      "eventsHint": "Selecteer de gebeurtenissen die deze webhook activeren",
+      "site": "Site",
+      "allSites": "Alle Sites",
+      "secret": "Geheime Sleutel",
+      "secretPlaceholder": "Voer geheime sleutel in voor handtekeningverificatie",
+      "secretHint": "Optioneel: Geheime sleutel voor webhook handtekeningverificatie",
+      "save": "Opslaan",
+      "saving": "Opslaan...",
+      "saveError": "Webhook opslaan mislukt",
+      "loadError": "Webhook laden mislukt"
+    }
+  },
+  "billing": {
+    "title": "Facturering en Plannen",
+    "description": "Beheer uw abonnement, facturering en gebruik",
+    "currentPlan": "Huidig Plan",
+    "nextBilling": "Volgende Facturering",
+    "periodEnd": "Periode Einde",
+    "renewsOn": "Verlengt op",
+    "dueOn": "Vervalt op",
+    "noUpcomingInvoice": "Geen aankomende factuur",
+    "cancelsAtPeriodEnd": "Annuleert aan einde periode",
+    "tabs": {
+      "overview": "Overzicht",
+      "plans": "Plannen",
+      "usage": "Gebruik",
+      "invoices": "Facturen",
+      "payment": "Betaalmethoden"
+    },
+    "status": {
+      "active": "Actief",
+      "past_due": "Achterstallig",
+      "canceled": "Geannuleerd",
+      "trialing": "Proefperiode",
+      "incomplete": "Onvolledig"
+    },
+    "plans": {
+      "popular": "Populair",
+      "month": "maand",
+      "year": "jaar",
+      "sites": "Sites",
+      "aiCredits": "AI Credits",
+      "integrations": "Integraties",
+      "unlimited": "Onbeperkt",
+      "currentPlan": "Huidig Plan",
+      "upgrade": "Upgraden",
+      "upgrading": "Upgraden...",
+      "upgradeSuccess": "Plan succesvol geüpgraded",
+      "upgradeError": "Plan upgraden mislukt"
+    },
+    "usage": {
+      "title": "Gebruik Tracking",
+      "description": "Volg uw gebruik over alle functies",
+      "noData": "Geen gebruiksgegevens beschikbaar",
+      "sites": "Sites",
+      "aiCredits": "AI Credits",
+      "integrations": "Integraties",
+      "storage": "Opslag",
+      "apiCalls": "API Aanroepen",
+      "unlimited": "Onbeperkt",
+      "resetsOn": "Reset op"
+    },
+    "invoices": {
+      "title": "Factuurgeschiedenis",
+      "description": "Bekijk en download uw facturen",
+      "noInvoices": "Geen facturen gevonden",
+      "number": "Factuur #",
+      "date": "Datum",
+      "amount": "Bedrag",
+      "status": "Status",
+      "period": "Periode",
+      "actions": "Acties",
+      "download": "Downloaden",
+      "downloadError": "Factuur downloaden mislukt",
+      "status": {
+        "paid": "Betaald",
+        "pending": "In Afwachting",
+        "failed": "Mislukt",
+        "void": "Ongeldig"
+      }
+    },
+    "paymentMethods": {
+      "title": "Betaalmethoden",
+      "description": "Beheer uw betaalmethoden",
+      "noPaymentMethods": "Geen betaalmethoden toegevoegd",
+      "addPaymentMethod": "Betaalmethode Toevoegen",
+      "addPaymentMethodHint": "Betaalmethode beheer wordt afgehandeld door Stripe checkout",
+      "default": "Standaard",
+      "expires": "Verloopt",
+      "setDefault": "Instellen als Standaard",
+      "setDefaultError": "Standaard betaalmethode instellen mislukt",
+      "deleteConfirmTitle": "Betaalmethode Verwijderen?",
+      "deleteConfirmDescription": "Weet u zeker dat u deze betaalmethode wilt verwijderen?",
+      "deleteError": "Betaalmethode verwijderen mislukt",
+      "cancel": "Annuleren",
+      "delete": "Verwijderen"
+    }
+  },
+  "errors": {
+    "networkError": "Netwerkfout - controleer uw verbinding",
+    "unauthorized": "Ongeautoriseerde toegang",
+    "notFound": "Bron niet gevonden",
+    "serverError": "Serverfout - probeer het later opnieuw",
+    "validationError": "Validatiefout",
+    "unknownError": "Er is een onbekende fout opgetreden"
+  }
+}
